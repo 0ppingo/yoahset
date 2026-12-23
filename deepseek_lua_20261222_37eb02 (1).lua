@@ -1,6 +1,5 @@
 --==============================================================================
--- RESET PLAYER — INDEPENDENT SCRIPT
--- Arquitetura modular | Whitelist automática | Reset AFK-efficiente
+-- Arquitetura modular | Whitelist automática efficiente
 --==============================================================================
 
 --==============================================================================
